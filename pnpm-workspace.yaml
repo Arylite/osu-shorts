@@ -1,0 +1,5 @@
+allowBuilds:
+  '@voxary/osr-parse': true
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@voxary/osr-parse@0.1.0-alpha.3'

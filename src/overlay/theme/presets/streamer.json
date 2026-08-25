@@ -1,0 +1,42 @@
+{
+  "colors": {
+    "primary": "#9146FF",
+    "secondary": "#FFFFFF",
+    "background": "#0E0E10",
+    "text": "#FFFFFF",
+    "accent": "#FF61E6"
+  },
+  "fonts": { "family": "Outfit" },
+  "perElement": {
+    "InfoCard": {
+      "anchor": "top-right",
+      "x": 0,
+      "y": 0,
+      "scale": 1.3,
+      "visible": true
+    },
+    "ComboCounter": {
+      "anchor": "bottom-left",
+      "x": 0,
+      "y": 0,
+      "scale": 1.3,
+      "visible": true
+    },
+    "AccuracyGraph": {
+      "anchor": "bottom-right",
+      "x": 0,
+      "y": 0,
+      "scale": 1.1,
+      "visible": true
+    },
+    "JudgementPopup": {
+      "anchor": "top-left",
+      "x": 0,
+      "y": 0,
+      "scale": 1.2,
+      "visible": true
+    }
+  },
+  "animationSpeedMultiplier": 1,
+  "watermark": { "text": "watch live on twitch.tv/example" }
+}

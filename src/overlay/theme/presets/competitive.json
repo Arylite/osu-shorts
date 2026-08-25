@@ -1,0 +1,41 @@
+{
+  "colors": {
+    "primary": "#00FF66",
+    "secondary": "#FFCC00",
+    "background": "#000000",
+    "text": "#FFFFFF",
+    "accent": "#FF3333"
+  },
+  "fonts": { "family": "RobotoMono" },
+  "perElement": {
+    "InfoCard": {
+      "anchor": "top-left",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "visible": true
+    },
+    "ComboCounter": {
+      "anchor": "bottom-left",
+      "x": 0,
+      "y": 0,
+      "scale": 1.2,
+      "visible": true
+    },
+    "AccuracyGraph": {
+      "anchor": "bottom-center",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "visible": true
+    },
+    "JudgementPopup": {
+      "anchor": "top-right",
+      "x": 0,
+      "y": 0,
+      "scale": 1.1,
+      "visible": true
+    }
+  },
+  "animationSpeedMultiplier": 1.2
+}
