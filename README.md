@@ -114,6 +114,14 @@ This is v1: CLI only, single machine.
 - Overlay fonts are whitelisted against whatever is bundled in
   `overlay/assets/fonts/`; anything else silently falls back with a
   warning rather than failing the render.
+- `@voxary/osr-parse` (pre-1.0, alpha) rejects any replay frame whose
+  key-state byte falls outside 0-255
+  (`ERR_OSR_FRAME_INVALID_FIELD`). Some osu!lazer-exported `.osr`
+  files hit this, since lazer's key-flag encoding is wider than
+  stable's classic bitmask. This is a limitation of that parser
+  dependency, not of osu-shorts itself; the job fails fast with a
+  clear `[parse] (ERR_PIPELINE_PARSE_FAILED)` error rather than
+  crashing or producing a corrupt video.
 
 ## Commands
 

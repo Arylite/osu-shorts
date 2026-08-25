@@ -10,7 +10,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "dev": "tsx src/cli.ts",
+    "dev": "tsx --env-file-if-exists=.env src/cli.ts",
     "lint": "eslint .",
     "test": "node --test src/**/*.test.ts",
     "test:e2e": "node --test test/e2e/**/*.test.ts",

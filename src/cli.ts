@@ -31,6 +31,13 @@ const STAGE_LABELS: Record<PipelineStageName, string> = {
 };
 
 function describeCause(cause: unknown): string {
+  // onStageWarning receives the raw PipelineStageError thrown by
+  // runStage() (unlike the fatal path below, which already unwraps
+  // one level) - unwrap it the same way so the actual reason shows,
+  // not just "Pipeline stage ... failed".
+  if (cause instanceof PipelineStageError) {
+    return describeCause(cause.cause);
+  }
   if (cause instanceof ParseStageError) {
     return `${cause.code}: ${cause.message}`;
   }

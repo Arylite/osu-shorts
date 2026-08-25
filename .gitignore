@@ -4,3 +4,5 @@ dist/
 .env
 .env.local
 CLAUDE.md
+manual-validation/
+videos/
